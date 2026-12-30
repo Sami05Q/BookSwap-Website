@@ -67,3 +67,5 @@ The project uses the browser's LocalStorage to store books and requests.
 **Project Type:** Front-End Web Development Project
 
 **Technologies:** HTML, CSS, JavaScript
+
+BookSwap Website - Final Version
