@@ -1,0 +1,206 @@
+@import url("header&footer.css");
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    flex: 1;
+}
+
+.description{
+    background: linear-gradient(to bottom, #d5d8ff, #ffffff);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 500px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    margin-top: -20px;
+}
+
+.description p{
+    margin-top: -10px;
+}
+
+.filter-box{
+    background: linear-gradient(to bottom, #efefef, #fcfcfc);
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    margin: 20px auto;
+    padding: 25px;
+    width: 700px;
+}
+
+.search-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 25px 40px;
+}
+
+.search-input{
+    display: flex;
+    gap: 10px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.search-box label{
+    font-weight: bold;
+    color: #20245f;
+    font-size: 17px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #284c75;
+    border-radius: 10px;
+}
+
+.search-box button {
+    background-color: #20245f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-box button:hover {
+    background-color: #343a82;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+}
+
+.filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex: 1;
+}
+
+.filter-item label {
+    font-weight: bold;
+    color: #20245f;
+    font-size: 17px;
+}
+
+.filter-item select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.books-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.book-card img{
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+}
+
+.book-card{
+    width: 220px;
+    height: 380px;
+    padding: 15px;
+    background: linear-gradient(to bottom, #d9dbddb1, #ffffff);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+}
+
+.buttons{
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.buttons a{
+    background-color: rgb(37, 40, 40);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.496);
+    display: inline-block;
+}
+
+.buttons a:hover{
+    background-color: #303787;
+    transform: translateY(-2px);
+    transition: 0.4s;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    main {
+        padding: 35px;
+    }
+
+    .description {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .filter-box {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .search-section {
+        margin: 15px 0;
+    }
+
+    .search-input {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .books-container {
+        width: 100%;
+    }
+
+    .book-card {
+        max-width: 220px;
+        box-sizing: border-box;
+    }
+
+}

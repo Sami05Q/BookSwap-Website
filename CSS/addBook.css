@@ -1,0 +1,109 @@
+@import url("header&footer.css");
+
+textarea{
+    resize: none;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+main h2{
+    font-size: 25px;
+}
+
+main p{
+    transform: translateY(-15px);
+}
+
+.add-book{
+    background: linear-gradient(to bottom, #c5d7eb, #feffff);
+    border-radius: 40px;
+    width: 30%;
+    height: 100px;
+    margin-bottom: 15px;
+    text-align: center;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 400px;
+    background: linear-gradient(to bottom, #f1f1f5, #ffffff);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.20);
+}
+
+form label {
+    margin-top: 10px;
+    background: linear-gradient(to right, #cddbf9, #f5f6f7);
+    border-radius: 5px;
+    padding-left: 10px;
+    width: 100px;
+    height: 20px;
+}
+
+form input,
+form select,
+form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form textarea {
+    min-height: 90px;
+    resize: none;
+    font-family: Arial, sans-serif;
+}
+
+form button {
+    background-color: #20265f;
+    color: white;
+    margin-top: 12px;
+    padding: 13px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 100%;
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    .add-book {
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+        padding: 10px;
+    }
+
+    .add-book h2 {
+        font-size: 22px;
+    }
+
+    .add-book p {
+        transform: none;
+    }
+
+    form {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+}

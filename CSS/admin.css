@@ -1,0 +1,168 @@
+@import url("header&footer.css");
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    flex: 1;
+}
+
+.admin-stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px;
+    flex-wrap: wrap;
+}
+
+
+.stat-card {
+    width: 180px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.requests-section {
+    width: 80%;
+    border: 2px solid #20265f;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+.section-title {
+    background-color: #20265fcf;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: -25px;
+}
+
+.requests-table-container {
+    max-height: 273px;
+    overflow-y: auto;
+    width: 100%;
+    margin: 30px auto 0;
+}
+
+.requests-table-container table {
+    width: 100%;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+    border: 1px solid #ccc;
+}
+
+.books-table-container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.books-table-container table {
+    width: 100%;
+}
+
+table button {
+    background-color: #ac3333;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+th{
+    background-color:rgba(11, 16, 88, 0.929);
+    color: white;
+}
+
+th, td {
+    padding: 10px 0px;
+    text-align: center;
+    border: 2px solid #000000;
+}
+
+.approve-btn{
+    background-color: #08e508ee;
+}
+.approve-btn:hover{
+    background-color: #14c014;
+}
+
+.reject-btn{
+    background-color: #af3030fb;
+}
+.reject-btn:hover{
+    background-color: #811010;
+}
+
+
+.remove-btn:hover{
+    background-color: #841a1a;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 100%;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    .requests-section {
+        width: 95%;
+        box-sizing: border-box;
+        padding: 10px;
+    }
+
+   .requests-table-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .requests-table-container table {
+        width: 600px;
+        min-width: 600px;
+        table-layout: auto;
+    }
+
+    .books-table-container{
+        width: 100%;
+    }
+
+    .remove-btn{
+        width: 70px;
+        margin-left: 10px;
+        margin-right: 10px;
+        
+    }
+
+    .books-table-container th:nth-child(1),
+    .books-table-container td:nth-child(1) {
+        width: 115px;
+    }
+
+    .books-table-container th:nth-child(4),
+    .books-table-container td:nth-child(4) {
+        width: 55px;
+    }
+}
