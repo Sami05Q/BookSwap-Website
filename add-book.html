@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Books</title>
+    <link rel="stylesheet" href="CSS/addBook.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="head">
+        <h1>BookSwap</h1>
+
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Books</a>
+            <a href="add-book.html">Add Book</a>
+            <a href="my-requests.html">My Requests</a>
+            <a href="admin.html">Admin</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="add-book">
+            <h2>Add a book 📘</h2>
+            <p>Share your textbook with other students.</p>
+        </div>
+
+        <form id="add-book-form">
+            <label for="bookTitle">Book Title:</label>
+            <input type="text" id="bookTitle" name="bookTitle" placeholder="Enter the name of the book" required>
+
+            <label for="course">Course Code:</label>
+            <input type="text" id="course" name="course" placeholder="Enter Course Code" required>
+
+            <label for="edition">Edition:</label>
+            <select id="edition" name="edition" required>
+                <option value="">Select Edition</option>
+                <option value="1st">1st Edition</option>
+                <option value="2nd">2nd Edition</option>
+                <option value="3rd">3rd Edition</option>
+            </select>
+
+            <label for="condition">Condition:</label>
+            <select id="condition" name="condition" required>
+                <option value="">Select Condition</option>
+                <option value="New">New</option>
+                <option value="Good">Good</option>
+                <option value="Used">Used</option>
+            </select>
+
+            <label for="price">Price (JOD):</label>
+            <input type="number" id="price" name="price" min="0" max="10" required>
+
+            <label for="description">Description:</label>
+            <textarea id="description" name="description"></textarea>
+
+            <label for="bookImage">Book Image:</label>
+            <input type="file" id="bookImage" name="bookImage" accept="image/*">
+
+            <button type="submit">Add Book</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-con">
+            <h3>BookSwap</h3>
+            <p>Your place to find, rent and exchange textbooks.</p>
+        </div>
+        <p class="copyright">
+        Copyright &copy; 2026 BookSwap. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="JavaScript/book-data.js"></script>
+    <script src="JavaScript/add-book.js"></script>
+</body>
+</html>

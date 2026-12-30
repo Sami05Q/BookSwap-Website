@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Requests | BookSwap</title>
+    <link rel="stylesheet" href="CSS/myRequests.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="head">
+        <h1>BookSwap</h1>
+
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Books</a>
+            <a href="add-book.html">Add Book</a>
+            <a href="my-requests.html">My Requests</a>
+            <a href="admin.html">Admin</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="text">
+            <h2>My Requests</h2>
+            <p>View your rental and exchange requests.</p>
+        </div>
+        
+        <table>
+            <tr>
+                <th>Book Title</th>
+                <th>Request Type</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+
+            <tbody id="requests-container"></tbody>
+        </table>
+    </main>
+    
+    <footer>
+        <div class="footer-con">
+            <h3>BookSwap</h3>
+            <p>Your place to find, rent and exchange textbooks.</p>
+        </div>
+        <p class="copyright">
+        Copyright &copy; 2026 BookSwap. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="JavaScript/book-data.js"></script>
+    <script src="JavaScript/my-requests.js"></script>
+</body>
+</html>

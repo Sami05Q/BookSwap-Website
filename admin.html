@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | BookSwap</title>
+    <link rel="stylesheet" href="CSS/admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="head">
+        <h1>BookSwap</h1>
+
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Books</a>
+            <a href="add-book.html">Add Book</a>
+            <a href="my-requests.html">My Requests</a>
+            <a href="admin.html">Admin</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Admin Dashboard</h2>
+        <p>Manage books and review student requests.</p>
+
+        <div class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Total Books</h3>
+                <p id="total-books">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Requests</h3>
+                <p id="total-requests">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Requests</h3>
+                <p id="pending-requests">0</p>
+            </div>
+
+        </div>
+
+        <div class="requests-section">
+            <h3 class="section-title">Manage Requests</h3>
+            <div class="requests-table-container">
+                <table>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Request Type</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                    <tbody id="admin-requests-container"></tbody>
+                </table>
+            </div>
+        </div>
+
+
+        <div class="books-table-container">
+            <h3 class="section-title">Manage Books</h3>
+            <table>
+                <tr>
+                    <th>Book Title</th>
+                    <th>Course</th>
+                    <th>Condition</th>
+                    <th>Price</th>
+                    <th>Action</th>
+                </tr>
+
+                <tbody id="admin-books-container"></tbody>
+            </table>
+        </div>
+
+    </main>
+    
+    <footer>
+        <div class="footer-con">
+            <h3>BookSwap</h3>
+            <p>Your place to find, rent and exchange textbooks.</p>
+        </div>
+        <p class="copyright">
+        Copyright &copy; 2026 BookSwap. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="JavaScript/book-data.js"></script>
+    <script src="JavaScript/admin.js"></script>
+</body>
+</html>

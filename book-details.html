@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details - BookSwap</title>
+    <link rel="stylesheet" href="CSS/details.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="head">
+        <h1>BookSwap</h1>
+
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Books</a>
+            <a href="add-book.html">Add Book</a>
+            <a href="my-requests.html">My Requests</a>
+            <a href="admin.html">Admin</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="details-contains">
+            <div class="detail-image">
+                <img src="Images/Book-icon.png" alt="Introduction to programming">
+                <img id="book-image" alt="Book Image">
+            </div>
+            <p id="no-book-message" style="display: none;">
+                No book selected. Please go back to Browse Books and select a book.
+            </p>
+            <div class="book-info">
+                <h2 id="book-title"></h2>
+                <p><b>Course :</b><span id="book-course"></span></p>
+                <p><b>Edition :</b> <span id="book-edition"></span> Edition</p>
+                <p><b>Condition :</b><span id="book-condition"></span></p>
+                <p><b>Availability :</b> <span id="book-availability"></span></p>
+                <p><b>Rental Price :</b><span id="book-price"></span> JOD</p>
+                <p><b>Description :</b> <span id="book-description"></span></p>
+
+                <div class="buttons">
+                    <button id="rent-button">Rent Book</button>
+                    <button id="exchange-button">Exchange Book</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-con">
+            <h3>BookSwap</h3>
+            <p>Your place to find, rent and exchange textbooks.</p>
+        </div>
+        <p class="copyright">
+        Copyright &copy; 2026 BookSwap. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="JavaScript/book-data.js"></script>
+    <script src="JavaScript/book-details.js"></script>
+</body>
+</html>

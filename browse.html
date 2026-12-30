@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Books</title>
+    <link rel="stylesheet" href="CSS/browse.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="head">
+        <h1>BookSwap</h1>
+
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Books</a>
+            <a href="add-book.html">Add Book</a>
+            <a href="my-requests.html">My Requests</a>
+            <a href="admin.html">Admin</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="description">
+            <h2>Browse Books</h2>
+            <p>Find the textbooks you need.</p>
+        </div>
+
+        <div class="filter-box">
+
+            <div class="search-section">
+
+                <div class="search-box">
+                    <label for="search">Search Title</label>
+                    <div class="search-input">
+                        <input type="text" id="search" placeholder="Search for Book">
+                        <button>Search</button>
+                    </div>
+                </div>
+                
+                <div class="filters">
+                    <div class="filter-item">
+                        <label for="course">Course</label>
+                        <select id="course">
+                            <option value="">All Courses</option>
+                            <option value="CS">CS</option>
+                            <option value="DA">DA</option>
+                            <option value="BIT">BIT</option>
+                            <option value="CIS">CIS</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-item">
+                        <label for="edition">Edition</label>
+                        <select id="edition">
+                            <option value="">All Editions</option>
+                            <option value="1st">1ˢᵗ Edition</option>
+                            <option value="2nd">2ⁿᵈ Edition</option>
+                            <option value="3rd">3ʳᵈ Edition</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-item">
+                        <label for="condition">Condition</label>
+                        <select id="condition">
+                            <option value="">All Conditions</option>
+                            <option value="New">New</option>
+                            <option value="Good">Good</option>
+                            <option value="Used">Used</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-item">
+                        <label for="sort">Sorted By</label>
+                        <select id="sort">
+                            <option value="">Defalut</option>
+                            <option value="High">Price: Low to High</option>
+                            <option value="Low">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="books-container"></div>
+    </main>
+
+    <footer>
+        <div class="footer-con">
+            <h3>BookSwap</h3>
+            <p>Your place to find, rent and exchange textbooks.</p>
+        </div>
+        <p class="copyright">
+        Copyright &copy; 2026 BookSwap. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="JavaScript/book-data.js"></script>
+    <script src="JavaScript/browse.js"></script>
+</body>
+</html>
